@@ -105,7 +105,7 @@ The New Yorker article introduces the "soul doc," Anthropic's internal document 
           content: [
             {
               type: "markdown",
-              content: `### What Is Alignment?
+              content: `#### What Is Alignment?
 
 Last week you saw how RLHF works: human raters compare model outputs and pick the "better" one. The model learns to produce responses that humans prefer. But who decides what "better" means?
 
@@ -132,7 +132,7 @@ The New Yorker article describes Anthropic's "soul doc," an internal document th
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -155,7 +155,7 @@ The Manhattan Project comparison from the Atlantic piece is powerful. Amodei com
           content: [
             {
               type: "markdown",
-              content: `### The Anthropic Dilemma
+              content: `#### The Anthropic Dilemma
 
 Anthropic put red lines in its Pentagon contract: Claude would not be used for fully autonomous weapons or domestic mass surveillance. The Pentagon accepted those terms initially. Then Defense Secretary Hegseth declared Anthropic a supply chain risk, threatening the company's commercial relationships across the entire defense industry, because Anthropic refused to remove the restrictions.
 
@@ -181,7 +181,7 @@ Dwarkesh Patel argues both sides have a point: the government can't let a privat
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -204,7 +204,7 @@ Push students past "the government shouldn't spy on people" to structural questi
           content: [
             {
               type: "markdown",
-              content: `### Government and AI
+              content: `#### Government and AI
 
 After Anthropic was sidelined, OpenAI signed the Pentagon deal. Sam Altman said he would seek the same red lines Anthropic demanded: no mass surveillance, no autonomous lethal weapons.
 
@@ -233,7 +233,7 @@ Outside OpenAI's headquarters, protesters wrote on the sidewalk in chalk: "Stand
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -256,7 +256,7 @@ This is intentionally hard. There is no clean answer. The best outcomes are stud
           content: [
             {
               type: "markdown",
-              content: `### Who Decides?
+              content: `#### Who Decides?
 
 You've now seen the alignment problem from multiple angles. Companies like Anthropic try to self-regulate, but they can be overruled by governments. Governments demand access, but they may use AI for surveillance. Contracts are negotiated behind closed doors with limited public transparency.
 
@@ -282,7 +282,7 @@ Forward look: "Next time we'll shift from who controls AI to where AI itself is 
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },

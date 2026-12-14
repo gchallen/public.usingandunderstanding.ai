@@ -95,7 +95,7 @@ The text-submission captures something durable from each pair. Read these after 
           content: [
             {
               type: "markdown",
-              content: `### What Changed in You?
+              content: `#### What Changed in You?
 
 You walked into this room in January with some set of assumptions about AI. Maybe you thought the hype was overblown, or that AGI was around the corner, or that ChatGPT was magic, or that none of it really mattered for your major. Fourteen weeks later, you have used these tools weekly in labs, read journalism that took the technology seriously and skeptically, and learned the actual mechanisms — next-token prediction, RLHF, embeddings, scaling, mixture of experts — that produce the outputs you see on the screen.
 
@@ -126,7 +126,7 @@ Bridge to Round 2: "You have given me your retrospective on AI. Now I want your 
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -151,7 +151,7 @@ Probe in the share-out for things that were good but invisible. Some of the desi
           content: [
             {
               type: "markdown",
-              content: `### What This Course Got Right
+              content: `#### What This Course Got Right
 
 This course was built on a set of bets. That you do not need a CS background to think clearly about AI. That AI should be examined critically, not celebrated. That conversations work better than lectures. That you learn AI by using it (creative media, study guides, data analysis, websites, your final project). That AI itself can be part of the course — preparation chats before discussions, agent-guided synthesis during them, a course site that is itself human-AI collaboration.
 
@@ -181,7 +181,7 @@ Bridge to Round 3: "You have given me what worked. Now flip it. If you were desi
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -208,7 +208,7 @@ Do not defend the course in the share-out. The students are the experts here. Yo
           content: [
             {
               type: "markdown",
-              content: `### What Should Change
+              content: `#### What Should Change
 
 You are the next instructor designing this course. You have to make it better than the version you just took. What do you do?
 
@@ -244,7 +244,7 @@ Possible closing line: "You were the first cohort of this course. The next cohor
         content: [
           {
             type: "markdown",
-            content: `### Share Out and Close
+            content: `#### Share Out and Close
 
 Geoff will ask a few pairs to share what they discussed, then close the semester.`,
           },

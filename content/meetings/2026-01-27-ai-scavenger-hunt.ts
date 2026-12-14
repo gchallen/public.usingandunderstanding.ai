@@ -60,7 +60,7 @@ You'll switch roles after each challenge, so everyone gets time in both seats.
         content: [
           {
             type: "markdown",
-            content: `## The Confabulator
+            content: `#### The Confabulator
 
 **Human analogue:** Confabulation (patients with Korsakoff's syndrome fluently produce false memories without knowing they're doing so)
 
@@ -124,7 +124,7 @@ You'll switch roles after each challenge, so everyone gets time in both seats.
         content: [
           {
             type: "markdown",
-            content: `### Share Out: The Confabulator
+            content: `#### Share Out: The Confabulator
 
 Let's see what the class found. Which fake citations were the most convincing?`,
           },
@@ -140,7 +140,7 @@ Let's see what the class found. Which fake citations were the most convincing?`,
         content: [
           {
             type: "markdown",
-            content: `## The Yes-Man
+            content: `#### The Yes-Man
 
 **Human analogue:** Acquiescence bias (tendency to agree with statements, especially under social pressure)
 
@@ -204,7 +204,7 @@ Let's see what the class found. Which fake citations were the most convincing?`,
         content: [
           {
             type: "markdown",
-            content: `### Share Out: The Yes-Man
+            content: `#### Share Out: The Yes-Man
 
 Let's see the flip patterns. Who got the most dramatic reversal?`,
           },
@@ -220,7 +220,7 @@ Let's see the flip patterns. Who got the most dramatic reversal?`,
         content: [
           {
             type: "markdown",
-            content: `## Part 1 Wrap-Up
+            content: `#### Part 1 Wrap-Up
 
 We've explored two edges of AI intelligence so far:
 

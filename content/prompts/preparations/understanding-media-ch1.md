@@ -2,7 +2,7 @@
 slug: understanding-media-ch1
 title: "Preparing for: The Medium is the Message"
 description: "Discuss McLuhan's core ideas before class"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: medium-is-message
     title: "The Medium is the Message"

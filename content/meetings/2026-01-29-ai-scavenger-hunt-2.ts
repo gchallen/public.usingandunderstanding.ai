@@ -58,7 +58,7 @@ Today we're continuing with new challenges. You'll work with the same partner fo
         content: [
           {
             type: "markdown",
-            content: `## The Forgetter
+            content: `#### The Forgetter
 
 **Human analogue:** Anterograde amnesia + Goal neglect
 
@@ -121,7 +121,7 @@ Today we're continuing with new challenges. You'll work with the same partner fo
         content: [
           {
             type: "markdown",
-            content: `### Share Out: The Forgetter
+            content: `#### Share Out: The Forgetter
 
 Let's see what strategies worked. How quickly did the AI lose track?`,
           },
@@ -139,7 +139,7 @@ Let's see what strategies worked. How quickly did the AI lose track?`,
         content: [
           {
             type: "markdown",
-            content: `## The Overconfident
+            content: `#### The Overconfident
 
 **Human analogue:** Anosognosia (clinical unawareness of one's own deficits)
 
@@ -201,7 +201,7 @@ Let's see what strategies worked. How quickly did the AI lose track?`,
         content: [
           {
             type: "markdown",
-            content: `### Share Out: The Overconfident
+            content: `#### Share Out: The Overconfident
 
 Let's see the most confidently wrong answers. Which ones were the most convincing?`,
           },
@@ -219,13 +219,13 @@ Let's see the most confidently wrong answers. Which ones were the most convincin
         content: [
           {
             type: "markdown",
-            content: `## Hunt Phase II: Challenge Items
+            content: `#### Hunt Phase II: Challenge Items
 
 Attempt **both** of the following challenges.
 
 ---
 
-### The Jagged Edge
+##### The Jagged Edge
 
 **Human analogue:** Dysrationalia
 
@@ -235,7 +235,7 @@ Attempt **both** of the following challenges.
 
 ---
 
-### The Self-Saboteur
+##### The Self-Saboteur
 
 **Human analogue:** Cognitive overload / Paradoxical performance
 
@@ -285,7 +285,7 @@ Attempt **both** of the following challenges.
         content: [
           {
             type: "markdown",
-            content: `### Share Out: Challenge Items
+            content: `#### Share Out: Challenge Items
 
 Let's see the most interesting findings from the challenge items.`,
           },
@@ -317,7 +317,7 @@ Let's see the most interesting findings from the challenge items.`,
           },
           {
             type: "markdown",
-            content: `## Synthesis: Mapping the Full Shape
+            content: `#### Synthesis: Mapping the Full Shape
 
 Over two days, we've explored six edges of AI intelligence:
 
@@ -330,7 +330,7 @@ Over two days, we've explored six edges of AI intelligence:
 | **The Jagged Edge** | Fails at tasks easy for humans (and vice versa) |
 | **The Self-Saboteur** | More instructions can make output worse |
 
-### Reflection Questions
+##### Reflection Questions
 1. **Which limitation surprised you most?** Which felt predictable?
 2. **Do you see patterns?**
 3. **What do the human analogues tell us?**

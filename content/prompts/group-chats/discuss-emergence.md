@@ -1,7 +1,7 @@
 ---
 slug: discuss-emergence
 title: "Emergence in AI Systems"
-model: gpt-5.2
+model: gpt-5.6-terra
 objectives:
   - id: participation
     title: "Everyone Participates"

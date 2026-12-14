@@ -1,7 +1,7 @@
 ---
 slug: ai-safety-anthropic-dilemma
 title: "The Anthropic Dilemma"
-model: gpt-5.2
+model: gpt-5.6-terra
 objectives:
   - id: participation
     title: "Everyone Participates"

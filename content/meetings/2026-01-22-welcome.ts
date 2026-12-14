@@ -159,7 +159,7 @@ This is meta - they're using AI to learn about a test designed to evaluate AI in
     },
     {
       type: "markdown",
-      content: `### Before Next Class
+      content: `## Before Next Class
 
 Use an AI tool (ChatGPT, Claude, Gemini, etc.) to learn about the **Turing test**:
 - Who was Alan Turing?

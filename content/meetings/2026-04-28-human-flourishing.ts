@@ -105,7 +105,7 @@ Connect back to Apr 7 (RLHF). Students saw that human raters compare outputs and
           content: [
             {
               type: "markdown",
-              content: `### What Eludes AI?
+              content: `#### What Eludes AI?
 
 Sam Altman has said that future models, even an eventual GPT-6 or GPT-7, might be able to produce only something equivalent to "a real poet's okay poem." That is a strange admission: the same companies that promise AGI within a decade also concede they cannot reliably write well.
 
@@ -134,7 +134,7 @@ Sun's deeper claim is that voice itself comes from "the specificity of a life." 
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -159,7 +159,7 @@ The agent-guided chat is here so students can wrestle with the uncomfortable par
           content: [
             {
               type: "markdown",
-              content: `### The Economy We Want
+              content: `#### The Economy We Want
 
 OpenAI is currently worth more than Toyota, Coca-Cola, and Disney combined. This year, Big Tech plans to spend roughly **$650 billion** on AI infrastructure — about eight times the entire annual budget of the U.S. Department of Education. Bubble defenders argue this is fine: even if the AI bubble bursts and wipes out an estimated $35 trillion in global wealth, the fiber-optic cables and data centers and trained engineers it leaves behind will benefit everyone in the long run. "Stop trying to make bubbles go away," one entrepreneur wrote. "The benefits of innovation outweigh the costs of volatility."
 
@@ -185,7 +185,7 @@ Bridge to Round 3: "Shroff describes what AI is doing to the economy right now. 
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -214,7 +214,7 @@ The agent-guided chat is here because this is the hardest synthesis of the semes
           content: [
             {
               type: "markdown",
-              content: `### AGI and What Makes Us Human
+              content: `#### AGI and What Makes Us Human
 
 Last Tuesday closed with a flag: efficiency (MoE), access (local models), and focus (specialization) are all directions for *narrow* AI. The biggest question — AGI — got deferred to today.
 
@@ -246,7 +246,7 @@ Forward look: "Thursday is Final Project Workshop 2. You'll keep building. Today
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },

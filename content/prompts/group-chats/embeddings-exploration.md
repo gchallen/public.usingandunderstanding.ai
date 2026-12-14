@@ -1,7 +1,7 @@
 ---
 slug: embeddings-exploration
 title: "Exploring Embeddings"
-model: gpt-5.2
+model: gpt-5.6-terra
 objectives:
   - id: participation
     title: "Everyone Participates"

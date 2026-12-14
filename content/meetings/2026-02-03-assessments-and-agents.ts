@@ -39,7 +39,7 @@ Today has two parts. First, you'll learn how our conversational assessment syste
         content: [
           {
             type: "markdown",
-            content: `## Review Assessment Design
+            content: `#### Review Assessment Design
 Before you experience the assessment system, take a few minutes to understand how it works.
 **Find a partner** and enter each other's codes below.`,
           },
@@ -110,7 +110,7 @@ Before you experience the assessment system, take a few minutes to understand ho
         content: [
           {
             type: "markdown",
-            content: `## Complete the Turing Test
+            content: `#### Complete the Turing Test
 Now it's your turn. Complete the Turing Test assessment individually:
 **[Start the Turing Test](/assessments/turing-test)**
 This is a real conversational assessment — your first one for this course.
@@ -129,7 +129,7 @@ You'll have a chance to give feedback in the next stage.`,
         content: [
           {
             type: "markdown",
-            content: `## Assessment Feedback
+            content: `#### Assessment Feedback
 Now that you've experienced a conversational assessment, we'd like your honest feedback.`,
           },
           {
@@ -159,7 +159,7 @@ Do not spend the stage on the strangest thing you can find. The eerie material i
         content: [
           {
             type: "markdown",
-            content: `## Agents Talking to Agents
+            content: `#### Agents Talking to Agents
 The assessment system you just used is one form of multi-agent AI communication: structured, purpose-built. What happens when agent communication is less structured?
 
 **Find a new partner** and enter each other's codes below.`,

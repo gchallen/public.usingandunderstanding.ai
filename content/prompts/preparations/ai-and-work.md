@@ -2,7 +2,7 @@
 slug: ai-and-work
 title: "Preparing for: AI and Work"
 description: "Discuss how AI is changing work, who benefits, and what should be done about it"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: lived-experience
     title: "What's Actually Happening"

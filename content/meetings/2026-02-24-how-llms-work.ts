@@ -66,7 +66,7 @@ Today you'll explore how large language models (LLMs) actually work — not by r
           content: [
             {
               type: "markdown",
-              content: `### Next-Word Prediction
+              content: `#### Next-Word Prediction
 
 When you chat with an LLM like ChatGPT, it might look like the model writes a whole response at once. But that's not what's happening. LLMs actually generate text **one word at a time**. For each word, the model looks at everything that's been written so far and asks: "What word is most likely to come next?"
 
@@ -75,7 +75,7 @@ The tool below lets you see this process in action. Type a sentence and the mode
             { type: "llm-explorer" },
             {
               type: "markdown",
-              content: `### Temperature
+              content: `#### Temperature
 
 So the model assigns a probability to every possible next word. But when it's time to actually pick one, how does it decide? That's where **temperature** comes in.
 
@@ -131,7 +131,7 @@ The tool below sends the same prompt to the model at two different temperatures 
           content: [
             {
               type: "markdown",
-              content: `### A Simpler Model
+              content: `#### A Simpler Model
 
 You just saw that an LLM predicts the next word by looking at all the words that came before it. But what if a model only looked at the **last word** to make its prediction? That's what a Markov chain does.
 
@@ -188,7 +188,7 @@ The walkthrough will show you exactly how this works step by step. Pay attention
           content: [
             {
               type: "markdown",
-              content: `### What Are You Curious About?
+              content: `#### What Are You Curious About?
 
 Based on what you explored today, what questions do you have about how LLMs work? Think about what surprised you, what you couldn't explain, or what you want to understand better.
 
@@ -235,7 +235,7 @@ Enter at least 3 questions below. They can be about any aspect of how language m
           content: [
             {
               type: "markdown",
-              content: `### Investigate`,
+              content: `#### Investigate`,
             },
             { type: "selected-question", id: "llm-questions" },
             {

@@ -72,7 +72,7 @@ If a student is stuck, redirect: "What's something that annoys you that AI could
         content: [
           {
             type: "markdown",
-            content: `### What do you want to build?
+            content: `#### What do you want to build?
 
 You have about two hours of build time across today and Workshop 2. Pick something you can actually finish in that window. A small thing that works beats a big thing that doesn't.
 
@@ -115,7 +115,7 @@ Walk the room. If you hear an over-scoped pitch, jump in: "If you had to cut thi
           content: [
             {
               type: "markdown",
-              content: `### Pitch Your Project
+              content: `#### Pitch Your Project
 
 Take turns pitching to your partner. Each pitch should cover:
 
@@ -148,7 +148,7 @@ Then the listener gives feedback. The main question to ask your partner: **can t
         content: [
           {
             type: "markdown",
-            content: `### Your Refined Proposal
+            content: `#### Your Refined Proposal
 
 Based on your partner's feedback, write a revised proposal. It should be narrower than your original idea, not broader.
 
@@ -188,7 +188,7 @@ Students submit the current state of their work (a link, a doc, a preview URL) s
         content: [
           {
             type: "markdown",
-            content: `### Build
+            content: `#### Build
 
 Pick your tool and start building. You have about 35 minutes. The goal is not to finish, but to get far enough that you know exactly what you'll do first when Workshop 2 starts.
 
@@ -228,7 +228,7 @@ If students write vague things like "keep building" or "finish it," push back: "
         content: [
           {
             type: "markdown",
-            content: `### Where did you get, and what's next?
+            content: `#### Where did you get, and what's next?
 
 You're not expected to touch this between now and Workshop 2. So the question is: when you sit down next Thursday, what's the first concrete thing you'll do?
 

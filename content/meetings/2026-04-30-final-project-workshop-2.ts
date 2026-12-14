@@ -68,7 +68,7 @@ Give a two-minute warning around the 50-minute mark so everyone can get to a sho
         content: [
           {
             type: "markdown",
-            content: `### Keep Building
+            content: `#### Keep Building
 
 Reopen your tool and keep going. If you can't find your previous session, just start fresh — describe what you were making and go from there. The AI has no memory of last week's conversation anyway.
 
@@ -100,7 +100,7 @@ This is celebration and exposure, not evaluation. No submission, no rubric, no s
           content: [
             {
               type: "markdown",
-              content: `### Show Your Neighbor
+              content: `#### Show Your Neighbor
 
 Take turns showing your project to your group. Aim for about 4-5 minutes per person, including questions.
 

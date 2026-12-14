@@ -1,7 +1,7 @@
 ---
 slug: ai-companions-real-enough
 title: "Real Enough to Matter?"
-model: gpt-5.2
+model: gpt-5.6-terra
 objectives:
   - id: participation
     title: "Everyone Participates"

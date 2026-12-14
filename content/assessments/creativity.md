@@ -2,12 +2,12 @@
 slug: creativity
 title: Creativity and AI
 description: Take and defend positions on AI creativity, the mirror effect, and human-AI collaboration
-model: gpt-5.2
+model: gpt-5.6-terra
 visibility: public
 maxAttempts: 0
 showFeedback: true
 timeLimit: 50
-timeLimitEnforced: false
+timeLimitEnforced: true
 category: practice
 gradingScale:
   - grade: E

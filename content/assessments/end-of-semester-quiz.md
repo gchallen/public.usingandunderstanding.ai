@@ -2,15 +2,15 @@
 slug: end-of-semester-quiz
 title: End-of-Semester Quiz
 description: A reflective end-of-semester synthesis on what you've learned, done, and concluded about AI this semester.
-model: gpt-5.2
+model: gpt-5.6-terra
 visibility: tutoring-center
 examUuid: 780a0257-e125-4f50-9694-2041f8354fcc
 maxAttempts: 1
 showFeedback: true
 timeLimit: 50
-timeLimitEnforced: true
+timeLimitEnforced: false
 category: proctored
-hidden: false
+hidden: true
 gradingScale:
   - grade: E
     label: Excellent

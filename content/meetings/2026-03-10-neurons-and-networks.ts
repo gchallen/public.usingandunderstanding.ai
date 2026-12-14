@@ -65,7 +65,7 @@ You'll experiment with interactive visualizations, generate questions about what
       {
         label: "Explore: Single Neuron",
         estimatedTime: "10m",
-        facilitationNotes: `Let students explore freely. The NeuronExplorer lets them manipulate inputs, weights, bias, and activation functions. Most students will start by clicking around randomly — that's fine. The preset challenges (AND gate, OR gate) give them a concrete goal. Don't explain how neurons work yet — let them build intuitions through experimentation.`,
+        facilitationNotes: `Let students explore freely. The NeuronExplorer lets them manipulate inputs, weights, bias, and activation functions. Most students will start by clicking around randomly — that's fine. The "Try These" challenges ("Both needed" and "Either works," the AND gate and the OR gate in the technical view) give them a concrete goal. Don't explain how neurons work yet — let them build intuitions through experimentation.`,
         content: [],
         group: {
           id: "explore-neuron",
@@ -75,7 +75,7 @@ You'll experiment with interactive visualizations, generate questions about what
           content: [
             {
               type: "markdown",
-              content: `### A Single Artificial Neuron
+              content: `#### A Single Artificial Neuron
 
 An artificial neuron is the simplest building block in a neural network. It takes some inputs, multiplies each one by a weight, adds them up with a bias, and passes the result through an activation function. That's it — but from this simple operation, surprisingly complex behavior can emerge.
 
@@ -85,8 +85,8 @@ The tool below lets you experiment with a single neuron. Try adjusting the slide
             {
               type: "markdown",
               content: `**Things to try:**
-- Use the preset challenges (AND gate, OR gate) — can you figure out what the neuron needs to do?
-- What happens when you change the activation function? How does it change the neuron's behavior?
+- Try the "Try These" buttons, starting with "Both needed" and "Either works." Can you figure out what the neuron needs to do?
+- Select "Show details" to see the technical view, then change the activation function. How does it change the neuron's behavior?
 - Can you make the neuron fire for only specific input combinations?
 - Check out the biological analogy — how does this compare to what we know about brain cells?`,
             },
@@ -108,7 +108,7 @@ The tool below lets you experiment with a single neuron. Try adjusting the slide
           content: [
             {
               type: "markdown",
-              content: `### A Network of Neurons
+              content: `#### A Network of Neurons
 
 Now let's see what happens when you connect many neurons together. The network below is trained to recognize handwritten digits (0-9). Each neuron does the same basic operation you just explored — weighted sum, bias, activation function — but together they can do something much more impressive.`,
             },
@@ -117,7 +117,7 @@ Now let's see what happens when you connect many neurons together. The network b
               type: "markdown",
               content: `**Things to try:**
 - Draw a few digits and see if the network classifies them correctly. What digits does it struggle with?
-- Try the "Train" mode — watch the connections change color and thickness as the network learns from examples. Notice how the green and orange connections match the single neuron you just explored.
+- Try the "Train" mode — watch the connections change style and thickness as the network learns from examples. Notice how the solid (positive) and dashed (negative) connections match the single neuron you just explored.
 - Stop training partway and switch back to "Classify" — the network now uses your partially-trained model. Does it work? Try training longer and classify again.
 - Use "Learning" mode to step through exactly how the network learns from a single example — where do the errors flow?
 - Click on individual neurons to see what they're responding to — what patterns have they learned?
@@ -135,7 +135,7 @@ Now let's see what happens when you connect many neurons together. The network b
         content: [
           {
             type: "markdown",
-            content: `### Quick Check-In
+            content: `#### Quick Check-In
 
 Geoff will ask a few of you to share something you noticed or something that surprised you during the exploration.`,
           },
@@ -150,7 +150,7 @@ Geoff will ask a few of you to share something you noticed or something that sur
         content: [
           {
             type: "markdown",
-            content: `### What Are You Curious About?
+            content: `#### What Are You Curious About?
 
 Based on what you just explored, what questions do you have about how neurons and neural networks work? Think about what surprised you, what you couldn't explain, or what you want to understand better.
 
@@ -195,7 +195,7 @@ Enter at least 2 questions below.`,
           content: [
             {
               type: "markdown",
-              content: `### Investigate a Question`,
+              content: `#### Investigate a Question`,
             },
             {
               type: "selected-question",
@@ -233,7 +233,7 @@ Enter at least 2 questions below.`,
           content: [
             {
               type: "markdown",
-              content: `### Explain & Learn
+              content: `#### Explain & Learn
 
 You're with a new partner now. Take turns:
 
@@ -284,7 +284,7 @@ You're with a new partner now. Take turns:
         content: [
           {
             type: "markdown",
-            content: `### Looking Ahead
+            content: `#### Looking Ahead
 
 The artificial neurons and networks you explored today are the building blocks underneath the LLMs we've been discussing all semester. The same fundamental operations — weighted sums, activation functions, backpropagation — power everything from this digit recognizer to ChatGPT.
 

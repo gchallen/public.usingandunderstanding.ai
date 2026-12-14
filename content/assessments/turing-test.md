@@ -2,12 +2,12 @@
 slug: turing-test
 title: The Turing Test
 description: Demonstrate understanding of the Turing test and reason about AI capabilities
-model: gpt-5.2
+model: gpt-5.6-terra
 visibility: public
 maxAttempts: 0
 showFeedback: true
 timeLimit: 50
-timeLimitEnforced: false
+timeLimitEnforced: true
 category: practice
 gradingScale:
   - grade: E

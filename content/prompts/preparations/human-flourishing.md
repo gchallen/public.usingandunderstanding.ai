@@ -2,7 +2,7 @@
 slug: human-flourishing
 title: "Preparing for: Human Flourishing in an Age of AI"
 description: "Discuss what makes us human, what AI changes about flourishing, and what AGI would change if it arrives"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: what-eludes-ai
     title: "What AI Cannot Do"

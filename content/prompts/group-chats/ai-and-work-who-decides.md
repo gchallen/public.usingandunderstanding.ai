@@ -1,7 +1,7 @@
 ---
 slug: ai-and-work-who-decides
 title: "Who Decides How AI Changes Work?"
-model: gpt-5.2
+model: gpt-5.6-terra
 objectives:
   - id: participation
     title: "Everyone Participates"

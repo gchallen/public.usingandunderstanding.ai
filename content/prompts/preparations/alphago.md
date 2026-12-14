@@ -2,7 +2,7 @@
 slug: alphago
 title: "Preparing for: AlphaGo and the Nature of Intelligence"
 description: "Discuss themes of intelligence and creativity raised by the AlphaGo documentary"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: what-is-intelligence
     title: "What is Intelligence?"

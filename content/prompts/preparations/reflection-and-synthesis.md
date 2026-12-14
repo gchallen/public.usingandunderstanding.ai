@@ -2,7 +2,7 @@
 slug: reflection-and-synthesis
 title: "Preparing for: Reflection and Synthesis"
 description: "Think about what worked in the course, what should change, and what was missing entirely — before the last meeting"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: what-worked
     title: "What Worked, and the Bet Underneath"

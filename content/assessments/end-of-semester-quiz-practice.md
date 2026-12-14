@@ -2,7 +2,7 @@
 slug: end-of-semester-quiz-practice
 title: "End-of-Semester Quiz Practice"
 description: Practice for the End-of-Semester Quiz — same five reflection themes pushed a bit harder so you arrive prepared.
-model: gpt-5.2
+model: gpt-5.6-terra
 visibility: authenticated
 hidden: false
 maxAttempts: 0

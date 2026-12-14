@@ -100,7 +100,7 @@ On Tuesday, you trained a digit-recognition network built from simple artificial
           content: [
             {
               type: "markdown",
-              content: `### Emergence Everywhere
+              content: `#### Emergence Everywhere
 
 On Tuesday, you built a network from simple neurons — each one just multiplies inputs by weights, adds them up, and applies an activation function. Nothing fancy. Yet when you connected thousands of them and trained the network, it could recognize handwritten digits. Nobody programmed digit recognition — it *emerged* from training.
 
@@ -127,7 +127,7 @@ The first reading shows this same pattern everywhere in nature: water molecules 
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -156,7 +156,7 @@ Let pairs chew on this. The interesting tension: if biological neurons are so mu
           content: [
             {
               type: "markdown",
-              content: `### The Neuron Gap
+              content: `#### The Neuron Gap
 
 Geoff just shared a finding that may change how you think about Tuesday's exploration: it takes about **1,000 artificial neurons** to approximate what a **single biological neuron** does. The artificial neurons you explored on Tuesday are radically simpler than their biological counterparts.
 
@@ -183,7 +183,7 @@ Your digit network had a few hundred artificial neurons, joined by about 13,000 
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -204,7 +204,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### What Emerges at Scale
+              content: `#### What Emerges at Scale
 
 The digit network has about 13,000 parameters. GPT-4 has hundreds of billions — tens of millions of times more. Same basic building blocks (weighted sums + activation functions), incomprehensibly different scale.
 
@@ -233,7 +233,7 @@ But there's a debate: are these "real" emergent abilities, or are they measureme
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -254,7 +254,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### So What?
+              content: `#### So What?
 
 Here's the thread: simple artificial neurons → digit recognition emerging from training → vastly more complex biological neurons → language models with billions of parameters displaying abilities nobody predicted.
 
@@ -281,7 +281,7 @@ Complex intelligence — whether in brains or in neural networks — emerges fro
         content: [
           {
             type: "markdown",
-            content: `### Closing Reflection
+            content: `#### Closing Reflection
 
 Four questions, four partners. The thread through today: the same simple operation — multiply, add, activate — at different scales produces digit recognition, language understanding, and abilities nobody designed. Whether that's "real" emergence or something else, it connects your hands-on experience on Tuesday to the biggest questions in AI.
 

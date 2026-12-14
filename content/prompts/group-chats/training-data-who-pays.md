@@ -1,7 +1,7 @@
 ---
 slug: training-data-who-pays
 title: "Who Pays for AI?"
-model: gpt-5.2
+model: gpt-5.6-terra
 objectives:
   - id: participation
     title: "Everyone Participates"

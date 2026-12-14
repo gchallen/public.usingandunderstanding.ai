@@ -102,7 +102,7 @@ This is the first meeting using **TextSubmissionBoard** — during share-outs, y
           content: [
             {
               type: "markdown",
-              content: `### The Blurry JPEG
+              content: `#### The Blurry JPEG
 
 Chiang argues that LLMs are lossy compression — like a JPEG that looks like the original but has lost information. The Xerox photocopier story makes this vivid: a copier silently substituted similar-looking numbers, and nobody noticed for years. When ChatGPT "hallucinates," Chiang says, that's a compression artifact — the system is interpolating between things it's seen, and sometimes the interpolation is wrong.
 
@@ -136,7 +136,7 @@ You can reference both articles during the discussion:
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -158,7 +158,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### The Case for Understanding
+              content: `#### The Case for Understanding
 
 Somers' key move: compression *requires* understanding. Eric Baum argues that to compress the world's information, you must discover its deep structure. Doris Tsao found that the brain represents faces as points in a 50-dimensional space — a lossy compression scheme. Kanerva showed that Sparse Distributed Memory, a model of human memory, is "eerily similar" to the Transformer architecture. And Hofstadter — who spent decades arguing AI couldn't think — changed his mind after GPT-4, saying cognition IS "seeing as" and that LLMs do this. But he's "terrified" by it.
 
@@ -192,7 +192,7 @@ You can reference both articles during the discussion:
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -214,7 +214,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### The Writing Test
+              content: `#### The Writing Test
 
 Chiang's strongest argument may be about writing. He says a first draft is "original ideas, poorly expressed" — you start with something to say and struggle to say it well. LLMs do the reverse: they produce polished prose without having had an original thought. Somers would counter that the sprinkler example shows LLMs can reason — GPT-4 correctly identifies which way water flows based on what appears to be genuine causal understanding.
 
@@ -248,7 +248,7 @@ You can reference both articles during the discussion:
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -264,7 +264,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
         content: [
           {
             type: "markdown",
-            content: `### Closing Reflection
+            content: `#### Closing Reflection
 
 Three questions, three partners, many perspectives. We started with Chiang's analogy — AI as a blurry JPEG — and asked whether that's fair. We looked at Somers' response — the scientific evidence that compression and understanding might be the same thing. And we got personal — what does this debate mean for writing, for creativity, for how we think about our own minds?
 

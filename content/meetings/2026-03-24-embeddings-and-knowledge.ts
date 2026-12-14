@@ -78,7 +78,7 @@ The session uses **agent-guided interaction** for the group discussion stage. In
         content: [
           {
             type: "markdown",
-            content: `### Explore Embedding Space
+            content: `#### Explore Embedding Space
 
 Use the embedding explorer below to investigate how AI represents meaning. Try things like:
 
@@ -104,7 +104,7 @@ Don't worry about understanding the math. Focus on building intuitions: what pat
         content: [
           {
             type: "markdown",
-            content: `### Capture Your Observations
+            content: `#### Capture Your Observations
 
 Write down one or two things that surprised you during the exploration. What did you expect to find, and what did you actually find?`,
           },
@@ -132,7 +132,7 @@ Write down one or two things that surprised you during the exploration. What did
           content: [
             {
               type: "markdown",
-              content: `### Share With Your Partner
+              content: `#### Share With Your Partner
 
 Take turns sharing what you discovered during the exploration:
 
@@ -160,7 +160,7 @@ Listen for observations that are different from your own. Your partner may have 
           content: [
             {
               type: "markdown",
-              content: `### Group Discussion
+              content: `#### Group Discussion
 
 Discuss your embedding discoveries with your group. An AI facilitator will guide the conversation, asking follow-up questions and connecting your observations.
 
@@ -184,7 +184,7 @@ This stage uses **agent-guided interaction**: instead of writing a summary, your
         content: [
           {
             type: "markdown",
-            content: `### Class Discussion
+            content: `#### Class Discussion
 
 Geoff will draw on your observations and group conversations to connect themes across the room.
 
@@ -205,7 +205,7 @@ Some questions to consider:
         content: [
           {
             type: "markdown",
-            content: `### Looking Ahead
+            content: `#### Looking Ahead
 
 Today you explored how AI turns meaning into geometry. Words become points in space, and relationships become directions. This is powerful enough to find relevant documents, answer questions, and generate coherent text. But it also encodes every bias and pattern in the training data.
 

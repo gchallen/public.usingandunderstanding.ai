@@ -68,7 +68,7 @@ Also push students to think about what MoE implies about knowledge: if different
           content: [
             {
               type: "markdown",
-              content: `### The Mixture of Experts Bet
+              content: `#### The Mixture of Experts Bet
 
 The biggest AI models have hundreds of billions of parameters. But here's something most people don't realize: many frontier models, including GPT-4, don't use all those parameters for every question. Instead, they use a technique called **mixture of experts (MoE)**.
 
@@ -97,7 +97,7 @@ This is a fundamentally different approach from "just make it bigger." Instead o
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -120,7 +120,7 @@ The access question is also important: cloud AI requires internet and often a su
           content: [
             {
               type: "markdown",
-              content: `### AI in Your Pocket
+              content: `#### AI in Your Pocket
 
 The biggest AI models require data centers full of GPUs. But a parallel effort is pushing AI in the opposite direction: making models small enough to run on your phone. Apple Intelligence runs a ~3 billion parameter model on-device. Google's Gemini Nano runs on Pixel phones. Open-source models like Llama have been compressed to run on laptops. These local models are less capable than cloud models, but they work offline, keep your data on your device, and cost nothing per query.
 
@@ -149,7 +149,7 @@ It also changes the economics: cloud AI costs money per query, and companies can
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -172,7 +172,7 @@ Push toward the structural question: companies like OpenAI are incentivized to b
           content: [
             {
               type: "markdown",
-              content: `### The Specialist vs. the Generalist
+              content: `#### The Specialist vs. the Generalist
 
 ChatGPT and Claude are generalists: you can ask them about cooking, physics, poetry, or debugging code. They're decent at all of it. But specialized AI systems often outperform generalists in their domain. AlphaFold predicted the 3D structure of nearly every known protein, something no generalist model could do. GitHub Copilot, fine-tuned specifically for code, often outperforms general models at programming tasks. Medical AI systems trained on clinical data can match radiologists at detecting certain cancers.
 
@@ -201,7 +201,7 @@ Forward look: "Thursday is your first Final Project Workshop. You'll be building
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },

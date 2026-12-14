@@ -46,7 +46,7 @@ Today you'll create images, video, and music using AI tools. For each round, you
           content: [
             {
               type: "markdown",
-              content: `### Round 1: Images
+              content: `#### Round 1: Images
 1. **Agree on a concept** with your partner
 2. **Work independently** — use AI image tool. Good free options: Google Gemini, ChatGPT, or Microsoft Copilot
 3. **Compare results**
@@ -68,7 +68,7 @@ Today you'll create images, video, and music using AI tools. For each round, you
         content: [
           {
             type: "markdown",
-            content: `### Class Gallery: Images`,
+            content: `#### Class Gallery: Images`,
           },
           { type: "media-gallery", submissionId: "creative-media-images" },
         ],
@@ -86,7 +86,7 @@ Today you'll create images, video, and music using AI tools. For each round, you
           content: [
             {
               type: "markdown",
-              content: `### Round 2: Video
+              content: `#### Round 2: Video
 1. **Agree on a concept** with your new partner
 2. **Work independently** — Pika is the best free option
 3. **Compare results**
@@ -108,7 +108,7 @@ Today you'll create images, video, and music using AI tools. For each round, you
         content: [
           {
             type: "markdown",
-            content: `### Class Gallery: Video`,
+            content: `#### Class Gallery: Video`,
           },
           { type: "media-gallery", submissionId: "creative-media-video" },
         ],
@@ -126,7 +126,7 @@ Today you'll create images, video, and music using AI tools. For each round, you
           content: [
             {
               type: "markdown",
-              content: `### Round 3: Music
+              content: `#### Round 3: Music
 1. **Agree on a concept** with your new partner
 2. **Work independently** — Suno best free option. Udio also works.
 3. **Compare results**
@@ -148,7 +148,7 @@ Today you'll create images, video, and music using AI tools. For each round, you
         content: [
           {
             type: "markdown",
-            content: `### Class Gallery: Music`,
+            content: `#### Class Gallery: Music`,
           },
           { type: "media-gallery", submissionId: "creative-media-music" },
         ],
@@ -161,7 +161,7 @@ Today you'll create images, video, and music using AI tools. For each round, you
         content: [
           {
             type: "markdown",
-            content: `### Closing Discussion
+            content: `#### Closing Discussion
 Now that you've used AI to create across three different media, let's reflect:
 - **Creative control:** Which medium gave you the most control? The least?
 - **Surprises:** Did the AI ever produce something better than what you imagined?

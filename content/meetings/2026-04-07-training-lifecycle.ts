@@ -72,7 +72,7 @@ The "base model" examples are the most surprising to students. They expect it to
           content: [
             {
               type: "markdown",
-              content: `### The Three Training Stages
+              content: `#### The Three Training Stages
 
 Modern AI assistants aren't trained all at once. They go through three distinct stages, and each stage changes how the model behaves:
 
@@ -82,7 +82,7 @@ Modern AI assistants aren't trained all at once. They go through three distinct 
 
 3. **RLHF (Reinforcement Learning from Human Feedback):** Human raters compare pairs of model outputs and pick the "better" one. The model learns to produce responses that humans prefer: warmer, more careful, more nuanced.
 
-### Match the Response to the Training Stage
+#### Match the Response to the Training Stage
 
 The tool below generates a real response from each training stage for the same prompt. You'll see **one response** and guess which stage produced it. After guessing, all three responses are revealed so you can compare. Try a few rounds with your partner.`,
             },
@@ -144,7 +144,7 @@ Don't resolve the disagreements. The point is that "better" is not objective, an
           content: [
             {
               type: "markdown",
-              content: `### Be the Preference Rater
+              content: `#### Be the Preference Rater
 
 Companies like OpenAI and Anthropic train their AI assistants using **human feedback**. Real people read pairs of model outputs and decide which one is "better." The model then learns to produce more outputs like the preferred ones.
 
@@ -200,7 +200,7 @@ Bridge: "You just did what RLHF workers do. Thousands of people around the world
           content: [
             {
               type: "markdown",
-              content: `### What Are You Curious About?
+              content: `#### What Are You Curious About?
 
 You've now seen how models change through training, and you've experienced the preference ranking process yourself. Based on what you observed and discussed, what questions do you have about how AI gets trained?
 
@@ -245,7 +245,7 @@ Enter at least 3 questions below.`,
           content: [
             {
               type: "markdown",
-              content: `### Investigate`,
+              content: `#### Investigate`,
             },
             { type: "selected-question", id: "training-questions" },
             {

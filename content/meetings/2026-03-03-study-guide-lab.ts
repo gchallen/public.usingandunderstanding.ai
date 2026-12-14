@@ -62,7 +62,7 @@ Have your materials ready (notes, slides, textbook) for another course you need 
           content: [
             {
               type: "markdown",
-              content: `### AI Learning Strategies
+              content: `#### AI Learning Strategies
 
 Before diving into studying, let's think about how to use AI well for learning. With your partner, discuss: what are effective ways to use AI that lead to *genuine learning*? What are ineffective ways — approaches that feel productive but don't actually help you learn?
 
@@ -111,7 +111,7 @@ Before diving into studying, let's think about how to use AI well for learning. 
           content: [
             {
               type: "markdown",
-              content: `### Practice Testing
+              content: `#### Practice Testing
 
 Self-testing is the gold standard of study techniques. Students who test themselves consistently outperform those who spend the same time re-reading material — even when the re-readers feel _more_ prepared. That false sense of readiness is called the *illusion of competence*: material feels familiar when you read it, but familiarity isn't the same as being able to produce an answer on an exam.
 
@@ -162,7 +162,7 @@ Self-testing is the gold standard of study techniques. Students who test themsel
           content: [
             {
               type: "markdown",
-              content: `### Build a Study Aid
+              content: `#### Build a Study Aid
 
 Creating organized study materials — concept maps, cheat sheets, summary notes — forces you to make decisions about what matters most and how ideas connect. This deep processing strengthens understanding. But there's a trap: if AI creates the study aid _for_ you, you skip the cognitive work that makes it valuable. A beautiful, clear AI-generated summary can make you feel like you understand the material when you've really just _read_ something that's easy to follow.
 

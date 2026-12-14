@@ -1,7 +1,7 @@
 ---
 slug: ai-and-work-whats-happening
 title: "What's Actually Happening to Work?"
-model: gpt-5.2
+model: gpt-5.6-terra
 objectives:
   - id: participation
     title: "Everyone Participates"

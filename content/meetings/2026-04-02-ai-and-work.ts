@@ -85,7 +85,7 @@ On Tuesday you used AI to analyze data, create visualizations, and discover insi
           content: [
             {
               type: "markdown",
-              content: `### Your Own Experience
+              content: `#### Your Own Experience
 
 On Tuesday you used AI to analyze data, create visualizations, and present findings. Think about that experience, and any other times you've used AI for work or school.
 
@@ -110,7 +110,7 @@ On Tuesday you used AI to analyze data, create visualizations, and present findi
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -131,7 +131,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### What's Actually Happening to Work
+              content: `#### What's Actually Happening to Work
 
 Thompson's coders say they're happier and more productive with AI. They spend less time on tedious boilerplate and more on interesting problems. But Jack Dorsey fired half of Block's employees because AI tools paired with smaller teams enabled "a new way of working."
 
@@ -155,7 +155,7 @@ Lowrey offers a framework: are you a horse (permanently displaced by a better te
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -176,7 +176,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Horse or Coal?
+              content: `#### Horse or Coal?
 
 Lowrey's framework: horses were replaced by tractors and never adapted. Coal was supposed to be replaced by efficiency, but the Jevons paradox meant demand actually increased. Radiologists were predicted to be obsolete by 2021, but they survived because improved imaging created new demand AND FDA regulation slowed AI deployment.
 
@@ -201,7 +201,7 @@ Lowrey's framework: horses were replaced by tractors and never adapted. Coal was
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -222,7 +222,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Who Decides?
+              content: `#### Who Decides?
 
 Cassidy describes two uses of AI: one that helps electricians diagnose problems faster (pro-worker) and another that surveils Amazon warehouse employees' every movement (anti-worker). Same technology, opposite effects. The difference isn't the AI. It's who decided how to deploy it and in whose interest.
 
@@ -246,7 +246,7 @@ Thompson's Block employees had no say in Dorsey's decision to fire them. Lowrey 
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },

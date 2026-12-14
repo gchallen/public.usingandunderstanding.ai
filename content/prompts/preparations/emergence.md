@@ -2,7 +2,7 @@
 slug: emergence
 title: "Preparing for: From Simple Parts"
 description: "Discuss how complexity emerges from simple building blocks — connecting neurons, networks, and intelligence"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: the-neuron-gap
     title: "The Neuron Gap"

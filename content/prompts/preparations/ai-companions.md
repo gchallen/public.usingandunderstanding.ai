@@ -2,7 +2,7 @@
 slug: ai-companions
 title: "Preparing for: AI Companions, Agents, and Trust"
 description: "Discuss what happens when people form emotional bonds with AI and let AI act on their behalf"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: emotional-bonds
     title: "Emotional Bonds with AI"

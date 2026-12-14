@@ -72,17 +72,17 @@ Use [ChatGPT](https://chatgpt.com), [Claude](https://claude.ai), or [Gemini](htt
           content: [
             {
               type: "markdown",
-              content: `### Choose a Dataset & Plan Your Analysis
+              content: `#### Choose a Dataset & Plan Your Analysis
 
 Pick a dataset that interests you. You can bring your own data or choose from the options below. Then brainstorm: what questions would be interesting to answer with this data?
 
-#### Illinois & University Datasets
+##### Illinois & University Datasets
 - **[Grey Book](https://www.bot.uillinois.edu/resources/gray_book)** — Faculty and staff salaries at Illinois. Compare departments, track trends, explore pay equity.
 - **[DMI Enrollment Data](https://dmi.illinois.edu/)** — Student enrollment, demographics, major trends, persistence rates at Illinois.
 - **[Illinois Open Data](https://data.illinois.gov/)** — State government datasets: transportation, health, economic data, and more.
 - **[Fighting Illini Stats](https://fightingillini.com/sports)** — Athletics data: basketball, football, historical records.
 
-#### Fun General Datasets
+##### Fun General Datasets
 - **[Spotify Tracks](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)** — 160K songs with audio features (danceability, energy, tempo). How has music changed over decades?
 - **[IMDB Movies](https://datasets.imdbws.com/)** — Movie ratings, genres, trends. What makes a highly-rated film?
 - **[College Majors & Salary](https://github.com/fivethirtyeight/data/tree/master/college-majors)** — Salary by major, gender gaps, employment rates. Which majors pay best?
@@ -126,7 +126,7 @@ Pick a dataset that interests you. You can bring your own data or choose from th
         content: [
           {
             type: "markdown",
-            content: `### Analyze Your Data with AI
+            content: `#### Analyze Your Data with AI
 
 Work individually with AI. Upload your dataset (or describe it) and start exploring your questions.
 
@@ -157,7 +157,7 @@ Work individually with AI. Upload your dataset (or describe it) and start explor
         content: [
           {
             type: "markdown",
-            content: `### Share Your Work
+            content: `#### Share Your Work
 
 Create a share link to your AI conversation and submit your best artifacts.
 
@@ -194,7 +194,7 @@ Your artifacts and conversation links may be shared publicly as examples of AI-a
         content: [
           {
             type: "markdown",
-            content: `### Gallery
+            content: `#### Gallery
 
 Let's see what everyone found. Geoff will show artifacts and ask a few students to walk us through their analysis.`,
           },

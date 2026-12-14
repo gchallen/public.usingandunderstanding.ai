@@ -89,7 +89,7 @@ The costs are bigger and more varied than you might expect. Four rounds of paire
           content: [
             {
               type: "markdown",
-              content: `### What Does AI Physically Cost?
+              content: `#### What Does AI Physically Cost?
 
 Wong's Atlantic piece describes Colossus using as much electricity as 200,000 homes. OpenAI has announced plans for facilities requiring more than 30 gigawatts total, more than all of New England's largest recorded demand. Since ChatGPT's launch, capital expenditures by Amazon, Microsoft, Meta, and Google have exceeded $600 billion — more, adjusted for inflation, than the entire interstate highway system.
 
@@ -116,7 +116,7 @@ To get data centers running fast, companies are turning to fossil fuels. Sam Alt
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -137,7 +137,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Who Pays?
+              content: `#### Who Pays?
 
 Colossus was built in Boxtown, a historically Black neighborhood in Memphis where life expectancy is already more than five years below the national average and cancer risk is four times higher. Residents found out about the data center after construction had already begun. Sarah Gladney's tomatoes wilted. Marilyn Gooch wonders whether her grandchildren should visit.
 
@@ -168,7 +168,7 @@ But the physical infrastructure is only one layer of hidden human cost. AI syste
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -189,7 +189,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Whose Work?
+              content: `#### Whose Work?
 
 Eric Schmidt told Stanford students to download whatever they need to build AI and "hire lawyers" to clean up later. OpenAI, Anthropic, and Meta have trained their models on massive troves of copyrighted books, art, and other media. Their legal defense: this is "fair use" because AI models produce original output, not copies.
 
@@ -218,7 +218,7 @@ Meanwhile, Dario Amodei wrote an internal memo in 2021 acknowledging that AI cou
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -239,7 +239,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Who Decides?
+              content: `#### Who Decides?
 
 Wallace-Wells describes an American status quo where the country is "hugely anxious about what's to come while at the same time seeming to lack real faith in anyone, or in any institution, to actually manage it." Congress held AI hearings in 2023. Everyone agreed the government should play a role. Almost nothing has happened since.
 
@@ -272,7 +272,7 @@ Local communities are fighting data center construction because it's the one tan
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -287,7 +287,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
         content: [
           {
             type: "markdown",
-            content: `### Closing Reflection
+            content: `#### Closing Reflection
 
 Four rounds, four kinds of cost: energy and infrastructure, environmental justice and human labor, intellectual property, and governance. The through-line is not that AI is too expensive. It's that the costs are real, they're unequally distributed, and right now almost nobody is deciding how to manage them.
 

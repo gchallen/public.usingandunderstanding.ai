@@ -80,7 +80,7 @@ Today you'll discuss the AlphaGo documentary in four rounds, each with a differe
           content: [
             {
               type: "markdown",
-              content: `### Can AI Be Creative?
+              content: `#### Can AI Be Creative?
 
 Move 37 was described as a move "no human would ever play" — yet it won the game. AlphaGo wasn't following strategies humans developed; it found something genuinely novel. But it had no intention, no aesthetic sense, no understanding of what it did.
 
@@ -107,7 +107,7 @@ You can reference the [annotated transcript](/readings/2017-04-21-alphago) for s
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -128,7 +128,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Why Do We Treat AI Like a Person?
+              content: `#### Why Do We Treat AI Like a Person?
 
 Throughout the documentary, commentators call AlphaGo "he" and "she." Fan Hui says it "showed him something." Even Julian Schrittwieser — one of the programmers — calls it "a very, very simple program" yet still slips into treating it as an agent with desires and personality.
 
@@ -155,7 +155,7 @@ You can reference the [annotated transcript](/readings/2017-04-21-alphago) for s
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -176,7 +176,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### What Does AI Reveal About Us?
+              content: `#### What Does AI Reveal About Us?
 
 Fan Hui describes playing AlphaGo as looking in a "mirror" — being "naked" because the AI has no personality, no emotions, no style to read. Players are left entirely alone with their own thinking. Meanwhile, AlphaGo's "slack moves" revealed that human Go players had been confusing "winning by a lot" with "winning safely" for centuries.
 
@@ -203,7 +203,7 @@ You can reference the [annotated transcript](/readings/2017-04-21-alphago) for s
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -224,7 +224,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Are Humans and AI Better Together?
+              content: `#### Are Humans and AI Better Together?
 
 Move 37 showed AI finding what humans couldn't. Move 78 showed Lee Sedol finding what AI couldn't. After losing to Deep Blue, Kasparov proposed "centaur chess" — humans and AI playing together — and found that "a weak human + machine + better process" beat "a strong human + machine + inferior process." Fan Hui went from devastation to using AlphaGo to become a stronger player. And despite AI now being unbeatable at both chess and Go, interest in both games has *increased* — professional Go players actually [got better and more creative](https://www.henrikkarlsson.xyz/p/go) after AlphaGo, with 60% of the improvement coming from moves that *deviated* from AI suggestions.
 
@@ -253,7 +253,7 @@ You can reference the [annotated transcript](/readings/2017-04-21-alphago) for s
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -268,7 +268,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
         content: [
           {
             type: "markdown",
-            content: `### Closing Reflection
+            content: `#### Closing Reflection
 
 Four questions, four partners, many perspectives. The AlphaGo story isn't just about Go — it's about what happens when humans encounter a machine that challenges our understanding of intelligence, creativity, and our own thinking.
 

@@ -2,7 +2,7 @@
 slug: quiz-3-practice
 title: "Quiz 3 Practice: Representations, Networks, and Costs"
 description: Practice for Quiz 3 — covers similar topics from different angles to help you prepare
-model: gpt-5.2
+model: gpt-5.6-terra
 visibility: authenticated
 hidden: true
 maxAttempts: 0

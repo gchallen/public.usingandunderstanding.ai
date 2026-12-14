@@ -2,7 +2,7 @@
 slug: does-ai-understand
 title: "Preparing for: Does AI Understand?"
 description: "Explore the debate between Chiang and Somers about whether AI truly understands"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: compression-understanding
     title: "Compression and Understanding"

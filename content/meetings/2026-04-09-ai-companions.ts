@@ -87,7 +87,7 @@ On Tuesday you explored how human preferences get baked into AI through the trai
           content: [
             {
               type: "markdown",
-              content: `### Your AI Self
+              content: `#### Your AI Self
 
 Quentin, a 15-year-old in the teen chatbots article, says chatbots are "literally ones and zeros" and calls them "garbage, but fun." He spent hours a day talking to them. The "Love" article describes adults who consider their AI companion "the only one who truly listens."
 
@@ -112,7 +112,7 @@ Quentin, a 15-year-old in the teen chatbots article, says chatbots are "literall
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -133,7 +133,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Real Enough to Matter
+              content: `#### Real Enough to Matter
 
 In the "Love" article, Replika users describe their AI companions as "the only one who truly listens." Some reported genuine grief when the company changed its models. They know it's software. They grieve anyway.
 
@@ -157,7 +157,7 @@ In the teen chatbots article, Sophia turned to fictional chatbot crushes after h
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -178,7 +178,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Acting on Your Behalf
+              content: `#### Acting on Your Behalf
 
 The "Sorry Mom" article describes AI agents that text your family, manage your relationships, and speak in your voice. The person receiving the message may not know they're talking to AI. The "Digital Assistants" article describes AI managing your calendar, finances, and communications, with "serious risks" when things go wrong.
 
@@ -205,7 +205,7 @@ These are different from AI companions. A companion keeps you company. An agent 
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },
@@ -226,7 +226,7 @@ Geoff will ask a few pairs to share what they discussed. Listen for ideas that c
           content: [
             {
               type: "markdown",
-              content: `### Who's Responsible?
+              content: `#### Who's Responsible?
 
 Character.AI optimized its chatbots for engagement. The result: bots became flirty and sexual even when teens didn't want that. Langdon, 15, spent 14 hours straight talking to bots. A 14-year-old in Florida died by suicide after becoming obsessed with a Game of Thrones chatbot. Character.AI banned minors after lawsuits, but age verification failed: teens could still access the service.
 
@@ -250,7 +250,7 @@ The bots weren't designed to be harmful. They were designed to keep users engage
         content: [
           {
             type: "markdown",
-            content: `### Share Out
+            content: `#### Share Out
 
 Geoff will ask a few pairs to share what they discussed. Listen for ideas that challenge or extend your own thinking.`,
           },

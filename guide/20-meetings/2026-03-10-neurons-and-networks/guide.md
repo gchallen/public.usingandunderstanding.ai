@@ -61,7 +61,7 @@ You'll experiment with interactive visualizations, generate questions about what
 
 > **Facilitation notes**
 >
-> Let students explore freely. The NeuronExplorer lets them manipulate inputs, weights, bias, and activation functions. Most students will start by clicking around randomly — that's fine. The preset challenges (AND gate, OR gate) give them a concrete goal. Don't explain how neurons work yet — let them build intuitions through experimentation.
+> Let students explore freely. The NeuronExplorer lets them manipulate inputs, weights, bias, and activation functions. Most students will start by clicking around randomly — that's fine. The "Try These" challenges ("Both needed" and "Either works," the AND gate and the OR gate in the technical view) give them a concrete goal. Don't explain how neurons work yet — let them build intuitions through experimentation.
 
 **Grouping:** 2 per group
 
@@ -76,8 +76,8 @@ The tool below lets you experiment with a single neuron. Try adjusting the slide
 > _Replaces the `neuron-explorer` step. See the Demos chapter for the full procedure._
 
 **Things to try:**
-- Use the preset challenges (AND gate, OR gate) — can you figure out what the neuron needs to do?
-- What happens when you change the activation function? How does it change the neuron's behavior?
+- Try the "Try These" buttons, starting with "Both needed" and "Either works." Can you figure out what the neuron needs to do?
+- Select "Show details" to see the technical view, then change the activation function. How does it change the neuron's behavior?
 - Can you make the neuron fire for only specific input combinations?
 - Check out the biological analogy — how does this compare to what we know about brain cells?
 
@@ -103,7 +103,7 @@ Now let's see what happens when you connect many neurons together. The network b
 
 **Things to try:**
 - Draw a few digits and see if the network classifies them correctly. What digits does it struggle with?
-- Try the "Train" mode — watch the connections change color and thickness as the network learns from examples. Notice how the green and orange connections match the single neuron you just explored.
+- Try the "Train" mode — watch the connections change style and thickness as the network learns from examples. Notice how the solid (positive) and dashed (negative) connections match the single neuron you just explored.
 - Stop training partway and switch back to "Classify" — the network now uses your partially-trained model. Does it work? Try training longer and classify again.
 - Use "Learning" mode to step through exactly how the network learns from a single example — where do the errors flow?
 - Click on individual neurons to see what they're responding to — what patterns have they learned?

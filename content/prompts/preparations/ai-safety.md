@@ -2,7 +2,7 @@
 slug: ai-safety
 title: "Preparing for: AI Safety, Alignment, and Governance"
 description: "Discuss who gets to decide how AI behaves and what happens when safety-focused companies meet government power"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: alignment-basics
     title: "What Alignment Means"

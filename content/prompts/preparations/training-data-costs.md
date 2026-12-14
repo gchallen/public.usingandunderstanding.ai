@@ -2,7 +2,7 @@
 slug: training-data-costs
 title: "Preparing for: Training Data and Its Costs"
 description: "Discuss the energy, environmental, and intellectual property costs of AI infrastructure"
-model: gpt-5.2
+model: gpt-5.6-terra
 topics:
   - id: energy-and-scale
     title: "Energy and Scale"
